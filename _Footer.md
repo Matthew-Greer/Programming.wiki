@@ -1,0 +1,1 @@
+[Idea](https://github.com/Matthew-Greer/Programming/wiki/Idea)
