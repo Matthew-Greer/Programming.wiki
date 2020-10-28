@@ -8,3 +8,7 @@ The snake will constantly move in the last pressed position until the player eit
  
 How to score - 
 As the snake constantly moves, if the snake travels over the path of an apple in the way the score will go up one and the apple will randomly relocate
+***
+
+Difficulty -
+Upon loading, the game will ask for you to set your speed (1-5) the higher the number the difficult the game will be and the faster the snake will move
