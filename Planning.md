@@ -12,6 +12,7 @@ Mainloop (draw) // creates background images and allows game to run, snake to mo
 Collision // checks to see if the snake has collided with the game border or the snake has collided with itself. Direction // checks to see if arrow keys are pressed and makes snake move in that direction.
 
 Evaluation:
- - 
+ - I decided to leave out a game over alert and instead let the game reload when the snake dies. I chose to do this because I felt it fit better with snake as a game to continuously let the player replay the game.
+- I used photoshop to create the background image and apple image to make them handcrafted specifically to fit my game.
 
 
