@@ -12,3 +12,6 @@ As the snake constantly moves, if the snake travels over the path of an apple in
 
 Difficulty -
 Upon loading, the game will ask for you to set your speed (1-5) the higher the number the difficult the game will be and the faster the snake will move
+****
+Username - 
+The page will ask for a username when the page loads. Their name will be displayed on the canvas.
