@@ -14,6 +14,6 @@ Collision // checks to see if the snake has collided with the game border or the
 Evaluation:
  - I decided to leave out a game over alert and instead let the game reload when the snake dies. I chose to do this because I felt it fit better with snake as a game to continuously let the player replay the game.
 - I used photoshop to create the background image and apple image to make them handcrafted specifically to fit my game.
-- I used "box" as a measurement of 32 x/y in my game and code because I made the background image to fit squares to those exact measurements.
+- I used the const "BOX" as a measurement of 32 x/y in my game and code because I made the background image to fit squares to those exact measurements.
 
 
