@@ -52,9 +52,9 @@ score -
 
 // takes information from fruit and changes score var accordingly 
 
-// if enemy is out of bottom edge of canvas then move back to top and move down the screen again  
+// if enemy is out of edge of canvas game ends  
 
-// if touching player then set gamerun to false 
+// if snake is touching border or overlaps itself game ends and reloads 
 
  
 
