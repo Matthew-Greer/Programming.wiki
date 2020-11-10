@@ -1,15 +1,68 @@
-Variables -
-Difficulty, name, snakeX/Y, direction moving.
+Variables  
 
-Array - 
-Apple spawn, snake movement.
+snakeX, snakeY, BOX(Const) 
 
-Object -
-Border, snake head.
+fruitX, fruitY, score
 
-Functions -
-Mainloop (draw) // creates background images and allows game to run, snake to move and apple to spawn.
-Collision // checks to see if the snake has collided with the game border or the snake has collided with itself. Direction // checks to see if arrow keys are pressed and makes snake move in that direction.
+various mp3 files
+ 
+Array  
+
+snake (hold multiple objects for snake info eg length/position) 
+
+fruit (hold multiple objects for fruit info, eg position) 
+
+Object  
+
+fruit 
+
+Events 
+
+Keydown // runs keyPressed function  
+
+Keyup // runs keyPressed function 
+
+Keyleft // runs keyPressed function
+
+Keyright // runs keyPressed function  
+
+ 
+
+Functions  
+
+draw (Mainloop) // runs x times per second based on difficulty set by player 
+
+//if gameRun == true then run all functions inside it 
+
+ 
+
+// if gameRun is false then display endgame score and username 
+
+ 
+
+snake move
+
+// if keypressed == true (eg left_key) 
+
+Then change snakeX/Y by BOX 
+
+// same applies for vertrical movement by snakeY changes needed 
+
+score
+
+// takes information from fruit and changes score var accordingly 
+
+// if enemy is out of bottom edge of canvas then move back to top and move down the screen again  
+
+// if touching player then set gamerun to false 
+
+ 
+
+ 
+
+fillText
+
+// displays score and player name
 
 Evaluation:
  - I decided to leave out a game over alert and instead let the game reload when the snake dies. I chose to do this because I felt it fit better with snake as a game to continuously let the player replay the game.
