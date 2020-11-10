@@ -1,4 +1,4 @@
-Variables  
+Variables -
 
 snakeX, snakeY, BOX(Const) 
 
@@ -6,17 +6,17 @@ fruitX, fruitY, score
 
 various mp3 files
  
-Array  
+Array -
 
 snake (hold multiple objects for snake info eg length/position) 
 
 fruit (hold multiple objects for fruit info, eg position) 
 
-Object  
+Objects -  
 
 fruit 
 
-Events 
+Events -
 
 Keydown // runs keyPressed function  
 
@@ -28,7 +28,7 @@ Keyright // runs keyPressed function
 
  
 
-Functions  
+Functions -
 
 draw (Mainloop) // runs x times per second based on difficulty set by player 
 
@@ -40,7 +40,7 @@ draw (Mainloop) // runs x times per second based on difficulty set by player
 
  
 
-snake move
+snake move -
 
 // if keypressed == true (eg left_key) 
 
@@ -48,7 +48,7 @@ Then change snakeX/Y by BOX
 
 // same applies for vertrical movement by snakeY changes needed 
 
-score
+score -
 
 // takes information from fruit and changes score var accordingly 
 
@@ -60,7 +60,7 @@ score
 
  
 
-fillText
+fillText -
 
 // displays score and player name
 
